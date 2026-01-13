@@ -1,0 +1,25 @@
+{
+  "name": "fb-leads-daily-roundup",
+  "version": "1.0.0",
+  "description": "Cloudflare Worker that fetches Facebook leads and sends daily email roundups",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "tail": "wrangler tail"
+  },
+  "keywords": [
+    "cloudflare-workers",
+    "facebook-leads",
+    "email-automation"
+  ],
+  "author": "Feisty Agency",
+  "license": "MIT",
+  "devDependencies": {
+    "wrangler": "^3.0.0"
+  },
+  "dependencies": {
+    "@tsndr/cloudflare-worker-jwt": "^3.2.1"
+  }
+}

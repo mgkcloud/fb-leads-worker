@@ -1,0 +1,20 @@
+name = "fb-leads-daily-roundup"
+main = "src/index.js"
+compatibility_date = "2024-01-01"
+node_compat = true
+account_id = "d39391642ca519e39cdea4721edd0d6e"
+
+# Scheduled triggers:
+# - Hourly: Google Sheets sync (every hour at minute 0)
+# - Daily: Email report at 1pm AEDT (2am UTC)
+[triggers]
+crons = ["0 * * * *", "0 2 * * *"]
+
+# Environment variables (secrets should be set via wrangler secret put)
+[vars]
+TIMEZONE = "Australia/Sydney"
+
+# KV namespace for storing recipient configuration
+[[kv_namespaces]]
+binding = "LEADS_CONFIG"
+id = "aab3bfd90bc84ae798a26c583c77e234"
